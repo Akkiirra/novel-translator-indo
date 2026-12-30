@@ -3,7 +3,10 @@
 Aplikasi Streamlit (plus CLI) untuk menerjemahkan light novel/webnovel berbahasa **Jepang, Mandarin, dan Inggris** ke **Bahasa Indonesia** memakai AI.
 
 > [!WARNING]
-> **Disclaimer penting.** Seluruh hasil terjemahan dibuat oleh AI. Hasilnya **tetap berpotensi mengandung kesalahan terjemahan, nuansa/konteks yang kurang tepat, serta salah penulisan nama tokoh atau istilah**. Selalu periksa ulang (terutama nama, istilah, dan dialog penting) sebelum dibaca atau dibagikan. Gunakan hanya pada novel yang kamu berhak olah, dan hormati hak cipta.
+> **Disclaimer penting.** Seluruh hasil terjemahan dibuat oleh AI. Hasilnya **tetap berpotensi mengandung kesalahan terjemahan, nuansa/konteks yang kurang tepat, serta salah penulisan nama tokoh atau istilah**. Selalu periksa ulang (terutama nama, istilah, dan dialog penting) sebelum dibaca. Gunakan hanya pada novel yang kamu berhak olah, dan hormati hak cipta.
+
+> [!CAUTION]
+> **HANYA UNTUK KEBUTUHAN PRIBADI.** Aplikasi ini dibuat semata-mata untuk pemakaian pribadi. Hasil terjemahan yang dihasilkan **tidak untuk dipublikasikan, dibagikan, diunggah, atau disebarluaskan ke mana pun** — termasuk situs web, media sosial, grup chat, forum, maupun platform baca novel. Terjemahan adalah karya turunan dari karya asli yang dilindungi hak cipta; mempublikasikannya tanpa izin penulis/penerbit dapat melanggar hukum. Segala penggunaan aplikasi ini dan hasil terjemahannya adalah tanggung jawab pengguna masing-masing.
 
 ## Fitur Utama
 - **Input:** EPUB, PDF (teks, atau hasil scan dengan OCR AI), TXT, MD, DOCX. Bahasa sumber (JP/ZH/EN) terdeteksi otomatis.
