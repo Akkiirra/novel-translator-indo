@@ -21,10 +21,24 @@ Aplikasi Streamlit (plus CLI) untuk menerjemahkan light novel/webnovel berbahasa
 - Python **3.11+** (diuji di 3.12)
 - Minimal satu API key AI (mis. Gemini gratis dari https://aistudio.google.com/apikey) atau Ollama lokal
 
+## Saran API Key Gratis
+Aplikasi ini bisa memakai beberapa provider sekaligus — tambahkan lebih dari satu key agar **cadangan otomatis** bisa pindah provider saat kuota salah satu habis. Berikut 5 provider yang bisa dipakai **gratis tanpa kartu kredit** (kuota/rate limit gratisnya bisa berubah sewaktu-waktu mengikuti kebijakan masing-masing provider):
+
+| # | Provider | Link buat API key | Keterangan |
+| --- | --- | --- | --- |
+| 1 | **Google Gemini** ⭐ rekomendasi utama | https://aistudio.google.com/apikey | Free tier untuk model Flash/Flash-Lite. Paling cocok untuk terjemahan novel: konteks panjang dan patuh glosarium romanji. Catatan: data free tier dapat dipakai Google untuk peningkatan produk. |
+| 2 | **Groq** | https://console.groq.com/keys | Free plan, sangat cepat, kompatibel OpenAI. Cocok sebagai cadangan saat Gemini kena kuota. |
+| 3 | **OpenRouter** | https://openrouter.ai/settings/keys | Gratis **hanya** untuk model yang ID-nya berakhiran `:free` (mis. `...:free`). Jangan pilih model berbayar dan jangan aktifkan auto top-up kalau tidak mau membayar. |
+| 4 | **Cloudflare Workers AI** | https://dash.cloudflare.com/profile/api-tokens | Alokasi gratis 10.000 Neurons/hari, reset pukul 00.00 UTC. Buat API token dengan izin Workers AI, lalu masukkan token + Account ID sesuai petunjuk di aplikasi. |
+| 5 | **NVIDIA NIM (build.nvidia.com)** | https://build.nvidia.com | Key gratis untuk anggota NVIDIA Developer Program, kompatibel OpenAI (`https://integrate.api.nvidia.com/v1`), pilih model bertanda *Free Endpoint*. Syaratnya untuk uji coba/pemakaian pribadi, bukan produksi komersial. |
+
+> [!TIP]
+> **Urutan saran pemakaian:** jadikan **Gemini** model utama, lalu tambahkan **Groq** dan **OpenRouter (`:free`)** sebagai cadangan otomatis. Simpan semua key hanya di `.env` atau menu **Setting** aplikasi — jangan pernah meng-commit key ke GitHub.
+
 ## Pemasangan
 ```powershell
-git clone https://github.com/USERNAME/novel-translator.git
-cd novel-translator
+git clone https://github.com/Akkiirra/novel-translator-indo.git
+cd novel-translator-indo
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
