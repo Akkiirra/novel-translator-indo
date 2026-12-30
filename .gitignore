@@ -1,0 +1,43 @@
+# Rahasia & konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.toml
+.streamlit/secrets.toml
+
+# Environment Python / Node
+.venv/
+venv/
+env/
+node_modules/
+
+# Cache & log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.log
+
+# Data lokal (cache SQLite berisi API key kustom, upload, hasil terjemahan, checkpoint)
+data/
+*.sqlite
+*.sqlite3
+*.db
+output/
+checkpoints/
+
+# File novel (berhak cipta)
+*.epub
+*.pdf
+*.docx
+*.txt
+!requirements.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
